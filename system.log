@@ -1,0 +1,7 @@
+INFO: System started
+INFO: Docker is running
+WARNING: Memory usage is high
+ERROR: Disk space is critical
+INFO: SSH service is active
+ERROR: Docker service failed
+WARNING: CPU usage is high
