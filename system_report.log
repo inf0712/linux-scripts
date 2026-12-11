@@ -1,0 +1,30 @@
+Friday 11 December 2026 08:35:17 PM IST
+ethermac
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       3.9Gi       1.5Gi       404Mi       2.9Gi       3.7Gi
+Swap:          2.0Gi          0B       2.0Gi
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           778M  2.4M  775M   1% /run
+/dev/nvme0n1p2  468G   79G  366G  18% /
+tmpfs           3.8G     0  3.8G   0% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+efivarfs        192K   73K  115K  39% /sys/firmware/efi/efivars
+tmpfs           3.8G     0  3.8G   0% /run/qemu
+/dev/nvme0n1p1  511M  6.2M  505M   2% /boot/efi
+tmpfs           778M  164K  778M   1% /run/user/1000
+Friday 11 December 2026 08:36:07 PM IST
+ethermac
+===== FREE MEMORY AVAILABLE =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       4.1Gi       1.3Gi       384Mi       2.9Gi       3.5Gi
+Swap:          2.0Gi          0B       2.0Gi
+----- DISK INFORMATION -----
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           778M  2.4M  775M   1% /run
+/dev/nvme0n1p2  468G   79G  366G  18% /
+tmpfs           3.8G     0  3.8G   0% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+efivarfs        192K   73K  115K  39% /sys/firmware/efi/efivars
+tmpfs           3.8G     0  3.8G   0% /run/qemu
+/dev/nvme0n1p1  511M  6.2M  505M   2% /boot/efi
+tmpfs           778M  164K  778M   1% /run/user/1000

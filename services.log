@@ -1,0 +1,5 @@
+INFO: Docker service started
+ERROR: SSH connection failed
+WARNING: Disk usage is high
+INFO: Nginx service started
+ERROR: Docker service stopped
