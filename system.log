@@ -5,3 +5,5 @@ ERROR: Disk space is critical
 INFO: SSH service is active
 ERROR: Docker service failed
 WARNING: CPU usage is high
+ 2026-12-12  17:49:00: [WARNING] : TEST SUCCESS 
+ 2026-12-12  17:49:00: [ERROR] : UNSUCCESSFUL MESSAGE TRANSFER 
